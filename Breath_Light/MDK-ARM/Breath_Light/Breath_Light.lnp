@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"breath_light\startup_stm32f103xb.o"
+"breath_light\main.o"
+"breath_light\gpio.o"
+"breath_light\tim.o"
+"breath_light\stm32f1xx_it.o"
+"breath_light\stm32f1xx_hal_msp.o"
+"breath_light\stm32f1xx_hal_gpio_ex.o"
+"breath_light\stm32f1xx_hal_tim.o"
+"breath_light\stm32f1xx_hal_tim_ex.o"
+"breath_light\stm32f1xx_hal.o"
+"breath_light\stm32f1xx_hal_rcc.o"
+"breath_light\stm32f1xx_hal_rcc_ex.o"
+"breath_light\stm32f1xx_hal_gpio.o"
+"breath_light\stm32f1xx_hal_dma.o"
+"breath_light\stm32f1xx_hal_cortex.o"
+"breath_light\stm32f1xx_hal_pwr.o"
+"breath_light\stm32f1xx_hal_flash.o"
+"breath_light\stm32f1xx_hal_flash_ex.o"
+"breath_light\stm32f1xx_hal_exti.o"
+"breath_light\system_stm32f1xx.o"
+--strict --scatter "Breath_Light\Breath_Light.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Breath_Light.map" -o Breath_Light\Breath_Light.axf

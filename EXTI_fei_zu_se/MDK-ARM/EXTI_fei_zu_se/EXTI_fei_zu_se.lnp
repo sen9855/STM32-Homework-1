@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"exti_fei_zu_se\startup_stm32f103xb.o"
+"exti_fei_zu_se\main.o"
+"exti_fei_zu_se\gpio.o"
+"exti_fei_zu_se\tim.o"
+"exti_fei_zu_se\stm32f1xx_it.o"
+"exti_fei_zu_se\stm32f1xx_hal_msp.o"
+"exti_fei_zu_se\stm32f1xx_hal_gpio_ex.o"
+"exti_fei_zu_se\stm32f1xx_hal_tim.o"
+"exti_fei_zu_se\stm32f1xx_hal_tim_ex.o"
+"exti_fei_zu_se\stm32f1xx_hal.o"
+"exti_fei_zu_se\stm32f1xx_hal_rcc.o"
+"exti_fei_zu_se\stm32f1xx_hal_rcc_ex.o"
+"exti_fei_zu_se\stm32f1xx_hal_gpio.o"
+"exti_fei_zu_se\stm32f1xx_hal_dma.o"
+"exti_fei_zu_se\stm32f1xx_hal_cortex.o"
+"exti_fei_zu_se\stm32f1xx_hal_pwr.o"
+"exti_fei_zu_se\stm32f1xx_hal_flash.o"
+"exti_fei_zu_se\stm32f1xx_hal_flash_ex.o"
+"exti_fei_zu_se\stm32f1xx_hal_exti.o"
+"exti_fei_zu_se\system_stm32f1xx.o"
+--strict --scatter "EXTI_fei_zu_se\EXTI_fei_zu_se.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "EXTI_fei_zu_se.map" -o EXTI_fei_zu_se\EXTI_fei_zu_se.axf
