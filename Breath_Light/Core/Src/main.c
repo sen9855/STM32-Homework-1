@@ -48,7 +48,7 @@
 	int led_pow=0;
 	int step1=1;
 	uint32_t sev_time=0;
-	int sev_pow=50;
+	int sev_pow=100;
 	int step2=1;
 /* USER CODE END PV */
 
@@ -117,8 +117,8 @@ int main(void)
 			sev_time=HAL_GetTick();
 			sev_pow+=step2;
 			
-			if (sev_pow>=250){step2=-1;}
-			else if(sev_pow<=50){step2=1;}
+			if (sev_pow>=500){step2=-1;}
+			else if(sev_pow<=100){step2=1;}
 			
 			__HAL_TIM_SET_COMPARE(&htim4,TIM_CHANNEL_3,sev_pow);
 		}		
