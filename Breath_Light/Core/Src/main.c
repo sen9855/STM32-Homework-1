@@ -103,7 +103,7 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {	
-		if (HAL_GetTick()-led_time>=10)
+/*		if (HAL_GetTick()-led_time>=10)
 		{
 			led_time=HAL_GetTick();
 			led_pow+=step1;
@@ -112,6 +112,7 @@ int main(void)
 			
 			__HAL_TIM_SET_COMPARE(&htim3,TIM_CHANNEL_1,led_pow);
 		}
+*/
 		if (HAL_GetTick()-sev_time>=5)
 		{
 			sev_time=HAL_GetTick();
